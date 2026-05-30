@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com",
+    "address": "Pune",
+    "contactNumber": "9876543210",
+    "dateOfBirth": "1980-05-12",
+    "joiningDate": "2024-01-15",
+    "department": "IT"
+  },
+  {
+    "id": 2,
+    "name": "Amit Joshi",
+    "email": "amit@gmail.com",
+    "address": "Nagpur",
+    "contactNumber": "8888888888",
+    "dateOfBirth": "2000-05-25",
+    "joiningDate": "2025-05-10",
+    "department": "Finance"
+  }
+]
